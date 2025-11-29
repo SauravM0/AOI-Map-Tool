@@ -146,6 +146,8 @@ To make this application truly production-ready, the following would be addresse
 
 Use this checklist to demonstrate the application's features:
 
+Demo Video Link: https://drive.google.com/file/d/1ou1LQJVvNF9KcXEMmkp4RGygxP3wzCPx/view?usp=sharing
+
 - [ ] **Layout**: Show the responsive layout (Left Rail, Panel, Map).
 - [ ] **Map Interaction**: Pan, zoom, and toggle "Full Screen" mode.
 - [ ] **Layer Management**: Toggle WMS and AOI layers off/on.
